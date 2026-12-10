@@ -1,0 +1,16 @@
+
+/* External CSS Example */
+
+body {
+    background-color: lightgray;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+p {
+    color: green;
+    font-size: 20px;
+}
