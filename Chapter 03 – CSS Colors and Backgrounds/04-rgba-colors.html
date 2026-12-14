@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS RGBA Colors</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .container {
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        .box {
+            padding: 20px;
+            margin: 10px auto;
+            width: 220px;
+        }
+
+        .one {
+            background-color: rgba(255, 0, 0, 1);
+        }
+
+        .two {
+            background-color: rgba(255, 0, 0, 0.7);
+        }
+
+        .three {
+            background-color: rgba(255, 0, 0, 0.4);
+        }
+
+        .four {
+            background-color: rgba(255, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS RGBA Colors</h1>
+    <h1>Definition (English): RGBA stands for Red, Green, Blue, and Alpha. The alpha value controls the transparency of a color.
+      Definition (Hindi): RGBA mein RGB ke saath Alpha value hoti hai, jo color ki transparency control karti hai.
+    </h1>
+    <h1>Alpha value:
+    - 0 = Fully transparent
+    - 0.5 = 50% transparent
+    - 1 = Fully opaque
+    </h1>
+
+    <div class="container">
+        <div class="box one">Alpha: 1</div>
+        <div class="box two">Alpha: 0.7</div>
+        <div class="box three">Alpha: 0.4</div>
+        <div class="box four">Alpha: 0.1</div>
+    </div>
+
+</body>
+</html>
