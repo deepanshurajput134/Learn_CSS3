@@ -1,0 +1,50 @@
+<!-- The CSS overflow-wrap property allows long words to break and wrap onto the next line when necessary. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Word Wrap</title>
+
+    <style>
+        .box {
+            width: 200px;
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .normal {
+            overflow-wrap: normal;
+        }
+
+        .break {
+            overflow-wrap: break-word;
+        }
+
+        .anywhere {
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Word Wrap</h1>
+
+    <h2>Normal</h2>
+    <div class="box normal">
+        ThisIsAVeryLongWordWithoutSpaces
+    </div>
+
+    <h2>Break Word</h2>
+    <div class="box break">
+        ThisIsAVeryLongWordWithoutSpaces
+    </div>
+
+    <h2>Anywhere</h2>
+    <div class="box anywhere">
+        ThisIsAVeryLongWordWithoutSpaces
+    </div>
+
+</body>
+</html>
