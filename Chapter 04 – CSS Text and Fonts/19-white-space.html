@@ -1,0 +1,59 @@
+<!-- white-space property control karti hai ki text ke spaces aur line breaks browser mein kaise display honge. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS White Space</title>
+
+    <style>
+        .box {
+            width: 250px;
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .normal {
+            white-space: normal;
+        }
+
+        .nowrap {
+            white-space: nowrap;
+        }
+
+        .pre {
+            white-space: pre;
+        }
+
+        .pre-wrap {
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS White Space</h1>
+
+    <h2>Normal</h2>
+    <div class="box normal">
+        Welcome    to
+        CSS Learning.
+    </div>
+
+    <h2>Nowrap</h2>
+    <div class="box nowrap">
+        Welcome to CSS Learning. This text will not wrap.
+    </div>
+
+    <h2>Pre</h2>
+    <div class="box pre">Welcome    to
+CSS Learning.</div>
+
+    <h2>Pre Wrap</h2>
+    <div class="box pre-wrap">Welcome    to
+CSS Learning.</div>
+
+</body>
+</html>
